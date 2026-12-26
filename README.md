@@ -79,8 +79,8 @@ Bank_System/
 
 ## 🚀 Getting Started
 
-```
 ## How to Run Locally
+
 1. Clone the repository:
 ```bash
 git clone https://github.com/ayakhder77/Bank-Management-System.git
