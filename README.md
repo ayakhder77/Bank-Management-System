@@ -82,7 +82,7 @@ Bank_System/
 ### Run
 1. Clone  this repository
 ```bash
-git clone [https://github.com/ayakhder77/Bank-Management-System.git](https://github.com/ayakhder77/Bank-Management-System.git) 
+git clone [https://github.com/ayakhder77/Bank-Management-System.git]
 
 2. Open `Bank_System.vcxproj` in Visual Studio.
 3. Press `Ctrl + F5` to build and run.
