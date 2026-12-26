@@ -79,11 +79,11 @@ Bank_System/
 
 ## 🚀 Getting Started
 
-### Run
-1. Clone  this repository
+```
+## How to Run Locally
+1. Clone the repository:
 ```bash
-git clone [https://github.com/ayakhder77/Bank-Management-System.git]
-
-2. Open `Bank_System.vcxproj` in Visual Studio.
-3. Press `Ctrl + F5` to build and run.
+git clone https://github.com/ayakhder77/Bank-Management-System.git
+```
+2.  Open `Bank_System.vcxproj` in Visual Studio.
 
